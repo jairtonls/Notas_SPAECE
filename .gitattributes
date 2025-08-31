@@ -1,0 +1,1 @@
+dist/Sistema_Acompanhamento_Alunos.exe filter=lfs diff=lfs merge=lfs -text
